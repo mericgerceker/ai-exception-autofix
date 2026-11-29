@@ -25,6 +25,7 @@ public class AiFixClient(IConfiguration config)
             2. Kalıcı bir çözüm için gerekli değişikliği doğrudan dosyalar üzerinde yap.
                Build veya testleri çalıştırmana gerek yok, testleri senden sonra biz çalıştıracağız.
             3. Son olarak "Asıl sebep" ve "Çözüm" başlıkları altında, Türkçe olarak
+               ne bulduğunu ve ne değiştirdiğini kısaca açıkla.
             """;
 
         var (exitCode, output, stdErr) = await ProcessRunner.RunAsync(workDir, "claude",
